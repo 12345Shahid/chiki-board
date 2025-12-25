@@ -1,0 +1,80 @@
+:root {
+  --neon-shobuj: #39ff14;
+  --hot-pinky: #ff69b4;
+  --andhar-purple: #1a0033;
+  --halud-glow: #ffff00;
+  --khuni-lal: #ff0000;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--andhar-purple);
+  color: var(--neon-shobuj);
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  color: var(--hot-pinky);
+  text-shadow: 2px 2px var(--halud-glow);
+}
+
+.chiki-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.kaka-board {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  overflow-x: auto;
+  border: 5px dashed var(--hot-pinky);
+}
+
+.thambee-col {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 2px solid var(--neon-shobuj);
+  min-width: 300px;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 10px 10px 0px var(--hot-pinky);
+}
+
+.kaam-card {
+  background-color: var(--halud-glow);
+  color: #000;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: grab;
+  font-weight: bold;
+  transform: rotate(-1deg);
+  transition: transform 0.2s;
+}
+
+.kaam-card:hover {
+  transform: rotate(2deg) scale(1.05);
+  background-color: var(--hot-pinky);
+  color: #fff;
+}
+
+button {
+  background: var(--neon-shobuj);
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--khuni-lal);
+}
+
+button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--khuni-lal);
+}
